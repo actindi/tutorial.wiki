@@ -5,8 +5,7 @@ Ruby
     * ゴール
         * インストールできる。
 * 参考
-    * [http://www.ruby-lang.org/ja/downloads/ ダウンロード]
-    * [http://pub.cozmixng.org/~the-rwiki/rw-cgi.rb?cmd=view;name=Ruby+Install+Guide Ruby Install Guide]
+    * [ダウンロード](http://www.ruby-lang.org/ja/downloads/)
 
 rvm
 ===
@@ -14,21 +13,22 @@ rvm
 * ゴール
     * インストールできる。
     * 複数のrubyバージョンを切り替えられる
-  * 参考
+* 参考
+    * [rvm](https://rvm.io/)
 
 Rubyチュートリアル
 ===============
 
 * ゴール
-    * [http://www.ie.u-ryukyu.ac.jp/~kono/software/s04/tutorial/ プログラミング入門 - Rubyを使って -, by Chris Pine, 日本語ver. by S. Nishiyama] を読み課題をやってみる。
+    * [プログラミング入門 - Rubyを使って -, by Chris Pine, 日本語ver. by S. Nishiyama](http://www.ie.u-ryukyu.ac.jp/~kono/software/s04/tutorial/)を読み課題をやってみる。
     * githubに自分のディレクトリを作成し、上記課題で作成したファイルをコミットする。
-    # rspecでテストを書いてみる。
+    * rspecでテストを書いてみる。
 * 参考
-    * [http://pine.fm/LearnToProgram/ Learn to Program, by Chris Pine] - 上記の原文
-    * [http://www.aoky.net/articles/why_poignant_guide_to_ruby/ ホワイの(感動的)Rubyガイド]
-    * [http://jp.rubyist.net/magazine/?0021-Rspec Rubyist Magazine - スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)]
-    * [http://d.hatena.ne.jp/g000001/20090321/1237638520 RspecでL-99 (P16～P17) - (gensym)]
-    * [http://www.amazon.co.jp/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0Ruby-%E7%AC%AC2%E7%89%88-%E8%A8%80%E8%AA%9E%E7%B7%A8-Dave-Thomas/dp/product-description/4274066428 『プログラミングRuby 第2版 言語編』]
+    * [上記の原文](http://pine.fm/LearnToProgram/ Learn to Program, by Chris Pine)
+    * [ホワイの(感動的)Rubyガイド](http://www.aoky.net/articles/why_poignant_guide_to_ruby/)
+    * [ Rubyist Magazine - スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)](http://jp.rubyist.net/magazine/?0021-Rspec)
+    * [RspecでL-99 (P16～P17) - (gensym)](http://d.hatena.ne.jp/g000001/20090321/1237638520)
+    * [『プログラミングRuby 第2版 言語編』](http://www.amazon.co.jp/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0Ruby-%E7%AC%AC2%E7%89%88-%E8%A8%80%E8%AA%9E%E7%B7%A8-Dave-Thomas/dp/product-description/4274066428)
 
 RubyGems
 ========
@@ -37,8 +37,8 @@ RubyGems
     * インストールできる。
     * gemコマンドを使ってgemのインストール、更新、削除ができる。
 * 参考
-    * [http://docs.rubygems.org/shelf/index RubyGems Manuals]
-    * [http://jp.rubyist.net/magazine/?0006-PackageManagement Rubyist Magazine - シリーズ パッケージマネジメント 【第 1 回】 RubyGems (1)]
+    * [RubyGems Manuals](http://docs.rubygems.org/shelf/index)
+    * [Rubyist Magazine - シリーズ パッケージマネジメント 【第 1 回】 RubyGems (1)](http://jp.rubyist.net/magazine/?0006-PackageManagement)
 
 Rake
 ====
@@ -47,5 +47,5 @@ Rake
     * インストールできる。
     * 何らかのCプログラムをコンパイルするRakefileが書ける。
 * 参考
-    * [http://www2s.biglobe.ne.jp/~idesaku/sss/tech/rake/ Rake]
-    * [http://github.com/komagata/cloister/blob/master/lib/tasks/p0t.rake lib/tasks/p0t.rake at master from komagata's cloister - GitHub]
+    * [Rake](http://www2s.biglobe.ne.jp/~idesaku/sss/tech/rake/)
+    * [lib/tasks/p0t.rake at master from komagata's cloister - GitHub](http://github.com/komagata/cloister/blob/master/lib/tasks/p0t.rake)
