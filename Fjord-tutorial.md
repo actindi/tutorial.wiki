@@ -1,8 +1,9 @@
 ## はじめにやること
 
 1. Lingr（チャットサービス）の[フィヨルド作業部屋](http://lingr.com/room/takoroom)（パスワードを隣の人とかに聞く）に入る。
-2. Githubのアカウントをフィヨルド作業部屋でkomagata@fjord.jpにメールする。（ここの編集権限とかを設定するので）
-3. [チュートリアル](https://github.com/fjordllc/tutorial/wiki)をやる。
+1. 自己紹介的なものをLingrに貼る。
+1. Githubのアカウントをフィヨルド作業部屋でkomagata@fjord.jpにメールする。（ここの編集権限とかを設定するので）
+1. [チュートリアル](https://github.com/fjordllc/tutorial/wiki)をやる。
 
 ## タイムスケジュール
 
