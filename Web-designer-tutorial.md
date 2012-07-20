@@ -20,6 +20,7 @@
     * clone, pushができる。remote branchが作れる。
 * 参照
 
+
 ## rvm
 
 * ゴール
@@ -33,7 +34,7 @@
     * RubyGemsの基本を理解する。
     * sassのgemをインストールできる。アンインストールできる。
 * 参照
-    * AAA
+    * (Command Reference)[http://guides.rubygems.org/command-reference/]
 
 ## Bundler
 
