@@ -4,7 +4,7 @@
     * Terminalの基本を理解する。
     * [黒い画面](http://fjord.jp/love/548.html)をやる。
 * 参照
-    * AAA
+    * [Mac OS X UNIX活用大全](http://www.amazon.co.jp/dp/4048683772)
 
 ## Git
 
@@ -12,29 +12,26 @@
     * Gitの基本を理解する。
     * [tryGit](http://try.github.com)をやる。
 * 参照
-    * AAA
 
 ## GitHub
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+    * Githubに自分のリポジトリを作る。
+    * clone, pushができる。remote branchが作れる。
 * 参照
-    * AAA
 
 ## rvm
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+    * rvmで複数バージョンのrubyをインストールできる。切り替えられる。
 * 参照
-    * AAA
+    * [Installing RVM](https://rvm.io/rvm/install/)
 
 ## RubyGems
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+    * RubyGemsの基本を理解する。
+    * sassのgemをインストールできる。アンインストールできる。
 * 参照
     * AAA
 
