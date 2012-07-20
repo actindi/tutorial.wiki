@@ -9,8 +9,8 @@
 ## Git
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+    * Gitの基本を理解する。
+    * [tryGit](http://try.github.com)をやる。
 * 参照
     * AAA
 
