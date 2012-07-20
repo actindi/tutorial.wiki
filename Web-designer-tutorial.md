@@ -43,14 +43,6 @@
 * 参照
     * AAA
 
-## Lokka
-
-* ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
-
 ## Haml
 
 * ゴール
@@ -60,6 +52,46 @@
     * AAA
 
 ## Sass
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * AAA
+
+## Compass
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * AAA
+
+## TwitterBootStrap
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * AAA
+
+## Sinatra-BootStrap
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * AAA
+
+## Lokka
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * AAA
+
+## Rails
 
 * ゴール
     * Terminalの基本を理解する。
