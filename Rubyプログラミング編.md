@@ -15,6 +15,7 @@ rvm
     * 複数のrubyバージョンを切り替えられる
 * 参考
     * [rvm](https://rvm.io/)
+    * [rvm install](https://rvm.io/rvm/install/)
 
 Rubyチュートリアル
 ===============
