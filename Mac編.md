@@ -16,3 +16,12 @@ OS X Lion
     * ゴール
         * [黒い画面の記事](http://fjord.jp/love/548.html)を見てやってみる。
         * [X　code command line toolsのインストール](http://pplog.org/?p=1845)
+
+PC性能
+--------
+
+* PCの性能の見方を知る
+    * ゴール
+        * [CPUが分かる](http://homepage2.nifty.com/kamurai/CPU.htm)
+        * [メモリが分かる](http://homepage2.nifty.com/kamurai/MEMORY.htm)
+        * [HDDが分かる](http://homepage2.nifty.com/kamurai/HDD.htm)
