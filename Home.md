@@ -2,6 +2,7 @@
 BSDライセンスですので是非、自習や会社の研修メニューなどで使っていただければ幸いです。サンプルプログラムがリポジトリに入っています。
 
 * [[FJORD Tutorial]]
+* [[プログラマー・デザイナー共通チュートリアル]]
 * [[Web Programmer Tutorial]]
 * [[Web Designer Tutorial]]
 
