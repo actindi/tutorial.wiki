@@ -1,3 +1,19 @@
+## HTML
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * [Mac OS X UNIX活用大全](http://www.amazon.co.jp/dp/4048683772)
+
+## CSS
+
+* ゴール
+    * Terminalの基本を理解する。
+    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+* 参照
+    * [Mac OS X UNIX活用大全](http://www.amazon.co.jp/dp/4048683772)
+
 ## Terminal
 
 * ゴール
