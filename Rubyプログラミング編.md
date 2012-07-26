@@ -40,6 +40,7 @@ RubyGems
 * 参考
     * [RubyGems Manuals](http://docs.rubygems.org/shelf/index)
     * [Rubyist Magazine - シリーズ パッケージマネジメント 【第 1 回】 RubyGems (1)](http://jp.rubyist.net/magazine/?0006-PackageManagement)
+    * [RubyGems Wikipedia](http://ja.wikipedia.org/wiki/RubyGems)
 
 Rake
 ====
