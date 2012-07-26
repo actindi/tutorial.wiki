@@ -15,7 +15,7 @@ OS X Lion
 * 基本を覚える
     * ゴール
         * [黒い画面の記事](http://fjord.jp/love/548.html)を見てやってみる。
-        * [Xcode command line toolsのインストール](http://pplog.org/?p=1845)
+        * [Xcode command line toolsのインストール](https://github.com/fjordllc/tutorial/wiki/Xcode-command-line-tools%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 
 PC性能
 --------
