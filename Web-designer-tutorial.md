@@ -1,100 +1,123 @@
-## 名刺のデザイン
+## 名刺作成
 
+今後、勉強会などで名刺を配る機会があるので、名刺を作っておく。
+
+* 名刺を作る準備
+    * 作る前に名刺をGoogleで検索、名刺の見本を発注、図書館などで本を借りて名刺の研究をよくする
+    * Illustlator使って作ったファイルで入稿できる印刷会社を検索し、予算、紙などを研究する
+* 名刺のルール
+    * 自分はデザイナーだとわかる名刺にする   
+    * 名前を載せる
+    * ブログのURL、Twitter、Facebook、Githubアカウントを載せる
+    * Illustlatorを使って自分でデザインする
+    * Illustlatorを使って入稿する
+    * Illustlator使って作ったファイルで入稿できる印刷会社に発注する
 * ゴール 
-    * 発注する！
-* 参考
-    * 参考ページ
+    * 発注する
+* 提出課題
+    * 名刺を渡す
 
-## rvm
+## Rubyを使う準備
+
+### rvm
 
 * ゴール
-    * rvmで複数バージョンのrubyをインストールできる。切り替えられる。
+    * rvmで複数バージョンのrubyをインストールできる。
+    * rvmで複数バージョンのrubyを切り替えられる。
 * 参照
     * [Installing RVM](https://rvm.io/rvm/install/)
 
-## RubyGems
+### RubyGems
 
 * ゴール
-    * RubyGemsの基本を理解する。
+    * RubyGemsの仕組みを理解する。
+* 課題
     * sassのgemをインストールできる。アンインストールできる。
 * 参照
     * (Command Reference)[http://guides.rubygems.org/command-reference/]
 
-## Bundler
+### Bundler
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
+    * Bundlerの仕組みを理解する。
+* 課題
+    * Bundlerをインストールする
+    * [fjord-sandbox](https://github.com/fjordllc/fjord-sandbox)に必要なGemをインストールする
 
-## Haml
+### Heroku
 
-* ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
 
-## Sass
+## HamlとSassを使う
+
+### Sinatra-BootStrap
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
+    * 
+    * 
+* 課題
+    * 
 
-## Compass
-
-* ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
-
-## TwitterBootStrap
+### Haml
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
+    * 
+    * 
+* 課題
+    * 
 
-## Sinatra-BootStrap
-
-* ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
-
-## Lokka
+### Sass
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
-* 参照
-    * AAA
+    * 
+    * 
+* 課題
+    * 
 
-## Rails
+### Compass
 
 * ゴール
-    * Terminalの基本を理解する。
-    * [黒い画面](http://fjord.jp/love/548.html)をやる。
+    * 
+    * 
+* 課題
+    * 
+
+## CMSのテーマを作る
+
+### Lokkaのテーマを作る
+
+* ゴール
+    *
+    * 
+* 課題
+    * 
+
+### TwitterBootStrapを使ってLokkaのテーマを作る
+
+* ゴール
+    * 
+    * 
 * 参照
-    * AAA
+    * 
+
+### WordPressのテーマを作る
+
+* ゴール
+    * 
+* 課題
+    * 
+
+## Railsにデザインを入れる
+
+* ゴール
+    * 
+    * 
+* 参照
+    * 
 
 ## デザインテロ
 
 * ゴール
-    * Terminalの基本を理解する。
-    * 何らかのイベントで成果を発表する。
+    * 
+    * 
 * 参照
-    * AAA
-
-## おまけ！（WordPress編）
-
-* ゴール
-    * お仕事を自分で取ってくる！
-* 参照
-    * 本買うとか。
+    * 
