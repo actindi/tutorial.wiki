@@ -77,6 +77,14 @@
 
 ### Heroku
 
+* ゴール
+    * Paasとは何かを知る。
+    * Herokuを使って公開する（Bundlerの課題のfjord-sandboxをデプロイする）。
+* やること
+    * Herokuコマンドをインストールする
+    * [fjord-sandbox](https://github.com/fjordllc/fjord-sandbox)をHerokuにデプロイする
+* 提出課題
+    * [fjord-sandbox](https://github.com/fjordllc/fjord-sandbox)をHerokuにデプロイし、そのURLをフィヨルドインターンのみんなに教える
 
 ## HamlとSassを使う
 
