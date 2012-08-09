@@ -13,6 +13,8 @@
     * Illustlatorを使って自分でデザインする
     * Illustlatorを使って入稿する
     * Illustlator使って作ったファイルで入稿できる印刷会社に発注する
+    * ※出来れば[レトロ印刷](http://jam-p.com/)で発注する
+    * ※ちなみに [@Horaotoko](https://twitter.com/Horaotoko) は [ここ](http://www.printsta.jp/) で作りました。
 * ゴール 
     * 発注し、自分がデザインした名刺を手に入れる
 * 提出課題
