@@ -21,7 +21,7 @@ Rubyチュートリアル
 ===============
 
 * ゴール
-    * [ドットインストール rubyの基礎](http://dotinstall.com/lessons/basic_ruby)をすべて見る。
+    * [ドットインストール Rubyの基礎](http://dotinstall.com/lessons/basic_ruby)をすべて見る。
     * [プログラミング入門 - Rubyを使って -, by Chris Pine, 日本語ver. by S. Nishiyama](http://www.ie.u-ryukyu.ac.jp/~kono/software/s04/tutorial/)を読み課題をやってみる。
     * githubに自分のディレクトリを作成し、上記課題で作成したファイルをコミットする。
     * rspecでテストを書いてみる。
