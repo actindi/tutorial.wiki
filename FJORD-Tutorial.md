@@ -5,6 +5,7 @@
 1. Githubのアカウントをフィヨルド作業部屋でkomagata@fjord.jpにメールする。（ここの編集権限とかを設定するので）
 1. [チュートリアル](https://github.com/fjordllc/tutorial/wiki)をやる。
 1. Gravatorのアイコンを自分に用意する。
+
 ## タイムスケジュール
 
 10:00〜19:00
