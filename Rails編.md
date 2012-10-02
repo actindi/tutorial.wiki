@@ -23,6 +23,7 @@ i18n
     * [Rails 2.3.4 と I18n - Rails 雑感 - Ruby on Rails with OIAX](http://www.oiax.jp/rails/zakkan/rails_2_3_4_and_i18n.html)
     * [i18n その後 - うんたらかんたらRuby - Rubyist](http://rubyist.g.hatena.ne.jp/rochefort/20091207/p1)
     * [2009-09-18 - akimatter](http://d.hatena.ne.jp/akm/20090918)
+    * [ドットインストール Ruby on Railsの基礎 Railsを日本語化しよう](http://dotinstall.com/lessons/basic_rails/6546)
 
 
 プラグイン
