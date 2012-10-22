@@ -6,6 +6,10 @@
 1. [チュートリアル](https://github.com/fjordllc/tutorial/wiki)をやる。
 1. Gravatorのアイコンを自分に用意する。
 
+## 進め方
+
+始業時にLingrに「今日XXXやります」と言って「今日はXXXやりました」って言って終わる。(via kazuhoさん)
+
 ## タイムスケジュール
 
 10:00〜19:00
