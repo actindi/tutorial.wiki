@@ -43,7 +43,8 @@ exception_notification
   * ゴール
     # 使い方がわかる。
   * 参考
-    # [rails's exception_notification at master - GitHub](http://github.com/rails/exception_notification)
+    * [rails's exception_notification at master - GitHub](http://github.com/rails/exception_notification)
+    * [Rails本番運用で役に立つプラグイン exception_notification](http://d.hatena.ne.jp/the_yokochi/20110517/1305641153)
 
 paperclip
 =========
