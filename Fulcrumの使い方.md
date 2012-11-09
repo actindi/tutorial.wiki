@@ -1,1 +1,10 @@
 Fulcrumの使い方
+# Storyを開始する
+![ful1](https://lh5.googleusercontent.com/-FidVhZxZUf4/UJyPjgGmwBI/AAAAAAAAAIc/G_dFUApdQqs/s800/%25E5%2585%25A8%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%252020121109%2520140705.jpg)
+* Storyタイトルの右にある「Start」のボタンをクリックすることで、ストーリー（タスク）を開始できます。
+![ful3](https://lh6.googleusercontent.com/-RD_rp-aTeH0/UJyQKmSPEDI/AAAAAAAAAIs/FunS2DArA3w/s800/%25E5%2585%25A8%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%252020121109%2520140947.jpg)
+Startボタンを押して開始されたStoryは、ボタンがFinishに変わります。
+
+* またStory名の左にある「＞」マークをクリックすると、そのストーリーの詳細を開く事ができます。
+![ful2](https://lh3.googleusercontent.com/-alLddvtK1Mo/UJyPNW5JqjI/AAAAAAAAAIM/NzMn_tLR8VY/s800/%25E5%2585%25A8%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%252020121109%2520140543.jpg)
+
