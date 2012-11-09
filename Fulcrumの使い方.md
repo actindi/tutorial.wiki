@@ -26,3 +26,18 @@ Fulcrumの使い方
 
 * Finishを押してボタンが黄色くなった段階でStoryを登録したメンバーに自動的にメールで通知が送られます。
 * 通知されたメンバーがStoryを確認し、登録内容がAccept（承認）されたらそのStoryは完了です。
+
+# Storyを登録する
+* Storyを登録するには、ホーム画面の右上にある「Add Story」のボタンを押します。
+
+![ful5](https://lh5.googleusercontent.com/-EaSILDSrWt8/UJyPTo6aaLI/AAAAAAAAAIU/10PH2tTgEoI/s800/%25E5%2585%25A8%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%252020121109%2520140543.jpg)
+
+*内容を記入して、Saveボタンを押すことでStoryを登録できます。
+
+![ful6](https://lh5.googleusercontent.com/--81flQIsNFM/UJyP4dFzqMI/AAAAAAAAAIk/KKLCQq5FCUc/s800/%25E5%2585%25A8%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%252020121109%2520140805.jpg)
+
+*EstimateはStoryの優先度です。数値が大きいほど優先度が高いです。
+*Story Typeは作業の種類を表してます。
+*StateはStoryの進行状況を表します。通常Unstartedから登録します。
+*Requested byはそのStoryの依頼者（登録者）です。
+*Owned byはStoryを引き受ける担当の人物を表します。
