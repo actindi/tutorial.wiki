@@ -30,8 +30,7 @@ Fulcrumの使い方
 
 ![ful5](https://lh4.googleusercontent.com/-NoM6CVlKbmA/UJyQWv91flI/AAAAAAAAAI0/X3WrM-WijO8/s800/%25E5%2585%25A8%25E7%2594%25BB%25E9%259D%25A2%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2597%25E3%2583%2581%25E3%2583%25A3%252020121109%2520141041.jpg)
 
-* Finishを押してボタンが黄色くなった段階でStoryを登録したメンバーに自動的にメールで通知が送られます。
-* 通知されたメンバーがStoryを確認し、登録内容がAccept（承認）されたらそのStoryは完了です。
+* 登録したメンバーがStoryを確認し、登録内容がAccept（承認）されたらそのStoryは完了です。
 
 # Storyを登録する
 * Storyを登録するには、ホーム画面の右上にある「Add Story」のボタンを押します。
