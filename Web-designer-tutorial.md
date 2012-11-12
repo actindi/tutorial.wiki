@@ -5,6 +5,7 @@
 * SinatraでSassとHamlを使ってサイトが作れる
 * LokkaでSinatraでSassとHamlを使った管理画面があるサイトが作れる
 * Railsのアプリにデザインが入れられる
+
 ### オプション
 * 名刺を作る
 * サーバを借りてみる
