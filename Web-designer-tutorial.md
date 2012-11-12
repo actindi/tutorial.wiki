@@ -30,7 +30,7 @@
 
 ## デザイン参考記事を読む
 
-良さそうな記事やスライドがあったらここに貼ってください
+便利リンク（良さそうな記事やスライドやサイトがあったらここに貼ってください）
 
 * [米国のデザイン教育から学んだこと](http://blog.btrax.com/jp/2012/03/17/what-i-learned-from-design-education/)
 * [ノンデザイナーのための配色理論](http://www.slideshare.net/saucerjp/ss-14902681)
