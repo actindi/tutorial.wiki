@@ -1,3 +1,10 @@
+## ロードマップ
+* HTMLとCSSでサイトが作れる
+* WordPressで管理画面があるサイトが作れる
+* SinatraでSassとHamlを使ってサイトが作れる
+* LokkaでSinatraでSassとHamlを使った管理画面があるサイトが作れる
+* Railsのアプリにデザインが入れられる
+
 ## 名刺作成（必要になったら）
 
 今後、勉強会などで名刺を配る機会があるので、名刺を作っておく。
@@ -91,13 +98,13 @@
 
 ## Rubyを使う準備
 
-### rvm
+### rbenv
 
 * ゴール
-    * rvmで複数バージョンのrubyをインストールできる。
-    * rvmで複数バージョンのrubyを切り替えられる。
+    * rbenvで複数バージョンのrubyをインストールできる。
+    * rbenvで複数バージョンのrubyを切り替えられる。
 * 参照
-    * [Installing RVM](https://rvm.io/rvm/install/)
+    * rbenv を入れる(http://blog.twiwt.org/e/66a1d0)
 
 ### RubyGems
 
