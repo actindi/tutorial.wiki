@@ -61,6 +61,8 @@
     * table
     * pre
 
+## Facebookページ作成に挑戦
+
 ## デザイン修行
 
 やっぱり、経験を増やすのがスキルアップに一番の近道なので数をこなしましょう。
@@ -127,11 +129,11 @@
 
 ## HamlとSassを使う
 
-### Sinatra-BootStrap
+### Sinatra-BootStrapでサイトを作ってみよう
 
 * ゴール
-    * 
-    * 
+    * Sassを使ってみる
+    * Hamlをつかってみる
 * 課題
     * 
 
