@@ -1,6 +1,6 @@
 ## ロードマップ
 ### メイン
-* HTMLとCSSでサイトが作れる
+* HTMLとCSSでサイトが作れる（webの基本で済）
 * WordPressで管理画面があるサイトが作れる
 * SinatraでSassとHamlを使ってサイトが作れる
 * LokkaでSinatraでSassとHamlを使った管理画面があるサイトが作れる
