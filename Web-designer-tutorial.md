@@ -36,6 +36,7 @@
 * [ノンデザイナーのための配色理論](http://www.slideshare.net/saucerjp/ss-14902681)
 * [色彩センスのいらない配色講座](http://www.slideshare.net/marippe/ss-9003317)
 * [stripe導入事例（デザイン参考）](https://stripe.com/gallery)
+* [http://subtlepatterns.com/（無料テクスチャサイト）](http://subtlepatterns.com/)
 
 ## ブログのデザイン
 
