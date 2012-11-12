@@ -38,7 +38,7 @@
 * [stripe導入事例（デザイン参考）](https://stripe.com/gallery)
 * [http://subtlepatterns.com/（無料テクスチャサイト）](http://subtlepatterns.com/)
 * [Webデザイナーによるカラーコードを使った便利なテクニックあれこれ](http://gigazine.net/news/20121109-code-side-of-color/)
-
+* [myfonts（画像から使われてるフォントを探せるサービス）](http://www.myfonts.com/WhatTheFont/)
 ## ブログのデザイン
 
 自分で自分のブログをデザインしてみましょう。WordPressかLokkaなど
