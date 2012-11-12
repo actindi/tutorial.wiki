@@ -35,6 +35,7 @@
 * [米国のデザイン教育から学んだこと](http://blog.btrax.com/jp/2012/03/17/what-i-learned-from-design-education/)
 * [ノンデザイナーのための配色理論](http://www.slideshare.net/saucerjp/ss-14902681)
 * [色彩センスのいらない配色講座](http://www.slideshare.net/marippe/ss-9003317)
+* [stripe導入事例（デザイン参考）](https://stripe.com/gallery)
 
 ## ブログのデザイン
 
