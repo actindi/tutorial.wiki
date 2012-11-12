@@ -37,6 +37,7 @@
 * [色彩センスのいらない配色講座](http://www.slideshare.net/marippe/ss-9003317)
 * [stripe導入事例（デザイン参考）](https://stripe.com/gallery)
 * [http://subtlepatterns.com/（無料テクスチャサイト）](http://subtlepatterns.com/)
+* [Webデザイナーによるカラーコードを使った便利なテクニックあれこれ](http://gigazine.net/news/20121109-code-side-of-color/)
 
 ## ブログのデザイン
 
