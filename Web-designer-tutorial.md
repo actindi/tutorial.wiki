@@ -57,7 +57,6 @@
     * blockquote
     * ol li
     * ul li
-    * p
     * dl dt dd
     * table
     * pre
