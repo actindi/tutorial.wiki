@@ -1,9 +1,13 @@
 ## ロードマップ
+### メイン
 * HTMLとCSSでサイトが作れる
 * WordPressで管理画面があるサイトが作れる
 * SinatraでSassとHamlを使ってサイトが作れる
 * LokkaでSinatraでSassとHamlを使った管理画面があるサイトが作れる
 * Railsのアプリにデザインが入れられる
+### オプション
+* 名刺を作る
+* TwitterBootStrapを使ってみる
 
 ## 名刺作成（必要になったら）
 
