@@ -7,15 +7,16 @@ Ruby
 * 参考
     * [ダウンロード](http://www.ruby-lang.org/ja/downloads/)
 
-rvm
+rbenv
 ===
 
 * ゴール
-    * インストールできる。
-    * 複数のrubyバージョンを切り替えられる
+    * インストールできる
+    * 複数のバージョンのrubyを切り替えることができる。
+
 * 参考
-    * [rvm](https://rvm.io/)
-    * [rvm install](https://rvm.io/rvm/install/)
+    * [rbenv](https://github.com/sstephenson/rbenv)
+    * [Mountain Lion に rbenv を導入](http://hrysd.hatenablog.com/entry/2012/11/13/012153)
 
 Rubyチュートリアル
 ===============
