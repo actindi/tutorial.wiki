@@ -37,6 +37,7 @@ sorcery
     * 使い方がわかる。
 * 参考
     * [ASCIIcasts - “Episode 283 - Sorceryで認証”](http://ja.asciicasts.com/episodes/283-authentication-with-sorcery)
+    * [Simple Password Authentication](https://github.com/NoamB/sorcery/wiki/Simple-Password-Authentication)
 
 exception_notification
 ======================
