@@ -78,33 +78,8 @@
     * table
     * pre
 
-## Facebookページ作成に挑戦
+## Facebookページ作成に挑戦（やってみたかったら）
 
-## デザイン修行
-
-やっぱり、経験を増やすのがスキルアップに一番の近道なので数をこなしましょう。
-もしくは、ボランティアでもいいので誰かのサイトを作ってあげる。
-今回の課題ではそれぞれトップページのみで構わない。
-
-* テーマの例
-    * 大企業サイト
-    * 店舗サイト
-    * ベンチャー企業サイト
-    * iPhoneアプリを宣伝するサイト
-    * webアプリの管理画面
-* ポイント
-    * デザインをする前にひたすらググって参考サイトを見つける
-    * 日本以外の国のものも見る
-    * ユーザーの気持ちになってデザインをする
-    * 売上（成果）が上がるにはどうしたらいいかを考える
-    * 時間をかけずにいいものを作る
-* ゴール
-    * デザイン参考サイトの見つけ方を身につける（英語でのググりかたも身につける）
-    * デザインのいいデザイナー、会社を見つける
-    * 自分がデザインをするのにどれくらいの時間がかかるのかを知る（効率の上げ方を考えられるようになる）
-    * 自分の苦手なジャンルを知る
-* 提出課題
-    * 今回作ったデザインを紹介する自分のポートフォーリオを作る
 
 ## Rubyを使う準備
 
@@ -114,7 +89,9 @@
     * rbenvで複数バージョンのrubyをインストールできる。
     * rbenvで複数バージョンのrubyを切り替えられる。
 * 参照
-    * rbenv を入れる(http://blog.twiwt.org/e/66a1d0)
+    * [Mountain Lion に rbenv を導入](http://hrysd.hatenablog.com/entry/2012/11/13/012153)    
+    * [rbenv を入れる](http://blog.twiwt.org/e/66a1d0)
+    
 
 ### RubyGems
 
@@ -169,6 +146,13 @@
     * 
 * 課題
     * 
+* 参照
+    * [Sass](http://sass-lang.com/)
+    * [Sass (Syntactically Awesome StyleSheets)](http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html)    
+    * [The Sass Way](http://thesassway.com/)
+    * [SCOUT（GUIアプリ）](http://mhs.github.com/scout-app/)
+    * [SASS LESS 2011 advent calender（電子書籍）](https://gihyo.jp/dp/sp/advent2011/G11C32)
+    * [SASS LESS 2011 advent calender（まとめ）](http://matome.naver.jp/odai/2132575963826097701)
 
 ### Compass
 
