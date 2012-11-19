@@ -57,6 +57,7 @@
 * [Webデザイナーによるカラーコードを使った便利なテクニックあれこれ](http://gigazine.net/news/20121109-code-side-of-color/)
 * [myfonts（画像から使われてるフォントを探せるサービス）](http://www.myfonts.com/WhatTheFont/)
 * [Webデザインや配色をサポートする新サービス Croppy](http://croppy.org/)
+* [第一回 プログラマ向けデザイン勉強会 #design4p で「ズルいデザインテクニック」発表させていただきました。](http://d.hatena.ne.jp/ken_c_lo/20121115/1353004699)
 
 ## ブログのデザイン
 
