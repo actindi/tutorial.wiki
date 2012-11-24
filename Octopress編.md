@@ -4,3 +4,4 @@
 
 [MacでOctopressをgithub pagesにセットアップするまでに行った事](http://qiita.com/items/06d8e447baee99163fc3)
 
+[Octopressのインストールから運用管理まで](http://tokkonopapa.github.com/blog/2011/12/30/octopress-on-github-and-bitbucket/)
