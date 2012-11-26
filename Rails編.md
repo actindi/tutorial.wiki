@@ -11,6 +11,7 @@ Rails
 * 参考
     * [RailsによるアジャイルWebアプリケーション開発](http://www.amazon.co.jp/Rails%E3%81%AB%E3%82%88%E3%82%8B%E3%82%A2%E3%82%B8%E3%83%A3%E3%82%A4%E3%83%ABWeb%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%8B%E7%99%BA-Sam-Ruby/dp/4274067858/ )
     * [実践 Rails](http://www.amazon.co.jp/%E5%AE%9F%E8%B7%B5-Rails-%E2%80%95%E5%BC%B7%E5%8A%9B%E3%81%AAWeb%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E3%81%99%E3%81%B0%E3%82%84%E3%81%8F%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF-Brad-Ediger/dp/4873113865)
+    * [rails-style-guide（Rails3スタイルガイド：適当日本語訳） - BitArts](http://bitarts.jp/blog/archives/004140.html)
 
 i18n
 ----
@@ -30,15 +31,6 @@ i18n
 プラグイン
 --------
 
-sorcery
-=======
-
-* ゴール
-    * 使い方がわかる。
-* 参考
-    * [ASCIIcasts - “Episode 283 - Sorceryで認証”](http://ja.asciicasts.com/episodes/283-authentication-with-sorcery)
-    * [Simple Password Authentication](https://github.com/NoamB/sorcery/wiki/Simple-Password-Authentication)
-
 exception_notification
 ======================
 
@@ -56,6 +48,16 @@ paperclip
 * 参考
     * [thoughtbot's paperclip at master - GitHub](http://github.com/thoughtbot/paperclip)
     * [Paperclipで画像を保存 - p0t](http://docs.komagata.org/3880)
+
+Sunspot
+=========
+
+* ゴール
+    * 使い方がわかる。
+* 参考
+    * [Sunspot: Solr-powered search for Ruby objects](http://sunspot.github.com/)
+    * [結局、Rails 3.2 で 大量のデータを検索する場合、Sunspot な Solr が一番 いい感じ。という面白くないオチ。 | JAM☆ぱん](http://playet.jugem.jp/?eid=169)
+
 
 テスト
 -----
