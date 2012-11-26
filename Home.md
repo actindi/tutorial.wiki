@@ -10,5 +10,5 @@ BSDライセンスですので是非、自習や会社の研修メニューな�
 ## 注意
 
 * プログラマーは[[Web Programmer Tutorial]]を、デザイナーは[[Web Designer Tutorial]]をやる。
-* わかんないことがあったら Skype Actindiシステム部 で聞く。
+* わかんないことがあったら yammer で聞く。
 * 新しく聞いたことは同じ作業をあとからやる人の為にWiki自体に追記・修正する。
