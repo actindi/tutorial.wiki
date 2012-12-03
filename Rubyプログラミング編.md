@@ -8,7 +8,9 @@ Ruby
     * [ダウンロード](http://www.ruby-lang.org/ja/downloads/)
 
 rbenv
-===
+=====
+
+rbenv はまだ使っていません。次の rvm で。
 
 * ゴール
     * インストールできる
@@ -17,6 +19,19 @@ rbenv
 * 参考
     * [rbenv](https://github.com/sstephenson/rbenv)
     * [Mountain Lion に rbenv を導入](http://hrysd.hatenablog.com/entry/2012/11/13/012153)
+
+
+RVM
+===
+
+* ゴール
+    * インストールできる
+    * 複数のバージョンのrubyを切り替えることができる。
+
+* 参考
+    * [RVM](https://rvm.io/)
+    * [rvm 入門 … 複数バージョンの Ruby と Rails を混在させる - まちゅダイアリー(2011-05-21)](http://www.machu.jp/diary//20110521.html#p01)
+
 
 Rubyチュートリアル
 ===============
