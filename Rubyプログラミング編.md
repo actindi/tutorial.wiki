@@ -45,7 +45,7 @@ Rubyチュートリアル
     * [上記の原文](http://pine.fm/LearnToProgram/ Learn to Program, by Chris Pine)
     * [ホワイの(感動的)Rubyガイド](http://www.aoky.net/articles/why_poignant_guide_to_ruby/)
     * [ Rubyist Magazine - スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)](http://jp.rubyist.net/magazine/?0021-Rspec)
-    * [RspecでL-99 (P16～P17) - (gensym)](http://d.hatena.ne.jp/g000001/20090321/1237638520)
+    * [RspecでL-99 (P16～P17) - (gensym)](http://g000001.cddddr.org/1237638520)
     * [Ruby for Newbies: Testing with Rspec ] (http://net.tutsplus.com/tutorials/ruby/ruby-for-newbies-testing-with-rspec/)
     * [『プログラミングRuby 第2版 言語編』](http://www.amazon.co.jp/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0Ruby-%E7%AC%AC2%E7%89%88-%E8%A8%80%E8%AA%9E%E7%B7%A8-Dave-Thomas/dp/product-description/4274066428)
     * (余裕ある人は [Ruby | Codecademy](http://www.codecademy.com/ja/tracks/ruby) やってみてもいいかも)
