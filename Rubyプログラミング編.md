@@ -30,7 +30,7 @@ RVM
 
 * 参考
     * [RVM](https://rvm.io/)
-    * [rvm 入門 … 複数バージョンの Ruby と Rails を混在させる - まちゅダイアリー(2011-05-21)](http://www.machu.jp/diary//20110521.html#p01)
+    * [rvm 入門 … 複数バージョンの Ruby と Rails を混在させる - まちゅダイアリー(2011-05-21)](http://www.machu.jp/diary/20110521.html#p01)
 
 
 Rubyチュートリアル
