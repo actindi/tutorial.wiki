@@ -85,5 +85,6 @@ rspec
 * 参考
     * [RSpec.info: Home](http://rspec.info/)
     * [Rubyist Magazine - スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)](http://jp.rubyist.net/magazine/?0021-Rspec)
+        * [Rails 3 でやってみた --『スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)』 - 牌語備忘録 - pygo](http://d.hatena.ne.jp/CortYuming/20120526/p3)
     * [Rails Way](http://www.amazon.co.jp/Rails-Professional-Ruby-Obie-Fernandez/dp/4798116998/)
     * [RSpecでRailsのテストをしてみるテスト。 | Ginpen.com](http://ginpen.com/2012/02/14/rspec-rails/)
