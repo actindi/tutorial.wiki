@@ -40,6 +40,7 @@ exception_notification
   * 参考
     * [rails's exception_notification at master - GitHub](http://github.com/rails/exception_notification)
     * [Rails本番運用で役に立つプラグイン exception_notification](http://d.hatena.ne.jp/the_yokochi/20110517/1305641153)
+    * [エラーの監視に便利な gem , exception_notification を使ってみた - gotagota日記](http://gotagotagoat.hatenablog.com/entry/2014/10/08/%E3%82%A8%E3%83%A9%E3%83%BC%E3%81%AE%E7%9B%A3%E8%A6%96%E3%81%AB%E4%BE%BF%E5%88%A9%E3%81%AA_gem_%2C_exception_notification_%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F)
 
 paperclip
 =========
