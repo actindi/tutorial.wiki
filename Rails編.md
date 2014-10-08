@@ -50,6 +50,7 @@ paperclip
 * 参考
     * [thoughtbot's paperclip at master - GitHub](http://github.com/thoughtbot/paperclip)
     * [Paperclipで画像を保存 - p0t](http://docs.komagata.org/3880)
+    * [RailsのファイルアップロードgemのPaperclipの使い方 - Rails Webook](http://ruby-rails.hatenadiary.com/entry/20140716/1405443484)  とりあえず触って動かしてみたい方はこれがおすすめ
 
 Sunspot
 =========
