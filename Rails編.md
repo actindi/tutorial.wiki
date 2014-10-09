@@ -60,6 +60,7 @@ Sunspot
 * 参考
     * [Sunspot: Solr-powered search for Ruby objects](http://sunspot.github.com/)
     * [結局、Rails 3.2 で 大量のデータを検索する場合、Sunspot な Solr が一番 いい感じ。という面白くないオチ。 | JAM☆ぱん](http://playet.jugem.jp/?eid=169)
+    * [Solr をとりあえず Rails で動かしてみた - gotagota日記](http://gotagotagoat.hatenablog.com/entry/2014/10/10/Solr_%E3%82%92%E3%81%A8%E3%82%8A%E3%81%82%E3%81%88%E3%81%9A_Rails_%E3%81%A7%E5%8B%95%E3%81%8B%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F)
 
 
 テスト
