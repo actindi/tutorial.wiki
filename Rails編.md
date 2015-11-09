@@ -3,6 +3,7 @@ Rails
 
 * ゴール
     * [Getting Started with Rails](http://guides.rubyonrails.org/getting_started.html)に従って Rails アプリケーションを作成する。
+    * [日本語のガイドがいい方はこちら](http://railsguides.jp/getting_started.html)
     * Action Controller を理解する。
     * Action View を理解する。
     * Active Record を理解する。
