@@ -23,6 +23,7 @@ i18n
 * 参考
     * [Rails3事始め: I18n](http://rails3try.blogspot.jp/search/label/I18n)
     * [Rails Internationalization (I18n) API](http://guides.rubyonrails.org/i18n.html)
+    * [Rails Internationalization (I18n) API（日本語）](http://railsguides.jp/i18n.html)
     * <del>[Rails I18n](http://rails-i18n.org/wiki/)</del>
     * [Rails 2.3.4 と I18n - Rails 雑感 - Ruby on Rails with OIAX](http://www.oiax.jp/rails/zakkan/rails_2_3_4_and_i18n.html)
         * [i18n その後 - うんたらかんたらRuby - Rubyist](http://rubyist.g.hatena.ne.jp/rochefort/20091207/p1)
