@@ -86,6 +86,7 @@ rspec
 
 * ゴール
     * rspecでテストが書ける。
+    * （注: 参考リンクに書いてあるコマンドは書き方が古かったりするので、テストを実行した際に出るwarningを参照して適宜書き換える）
 * 参考
     * [RSpec.info: Home](http://rspec.info/)
     * [RSpec の入門とその一歩先へ - t-wada の日記](http://d.hatena.ne.jp/t-wada/20100228/p1)
