@@ -91,6 +91,7 @@ rspec
     * [RSpec.info: Home](http://rspec.info/)
     * [RSpec の入門とその一歩先へ - t-wada の日記](http://d.hatena.ne.jp/t-wada/20100228/p1)
       * [requireでLoadErrorが出る時](http://blog.ruedap.com/2011/05/31/ruby-require-load-path)
+      * [RSpecのshouldはもう古い！新しい記法expectを使おう！](http://qiita.com/awakia/items/d880250adc8cdbe7a32f)
     * [Rubyist Magazine - スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)](http://jp.rubyist.net/magazine/?0021-Rspec)
         * [Rails 3 でやってみた --『スはスペックのス 【第 1 回】 RSpec の概要と、RSpec on Rails (モデル編)』 - 牌語備忘録 - pygo](http://d.hatena.ne.jp/CortYuming/20120526/p3)
     * [Rails Way](http://www.amazon.co.jp/Rails-Professional-Ruby-Obie-Fernandez/dp/4798116998/)
